@@ -11,8 +11,7 @@ Maintained by **Empire Tech Labs** · [github.com/empiretechlabs](https://github
 ## Project structure
 
 ```
-techx/
-  (see GitHub repository)
+README.md
 ```
 
 ## Quick start
